@@ -1,0 +1,20 @@
+{
+  "GET /health": {
+    "status": "ok",
+    "chunks_indexed": 22
+  },
+  "POST /ask": {
+    "status": "answered",
+    "answer": "Managers can approve expenses up to INR 25,000. [expense_policy#3] Anything above INR 25,000 needs director approval. [expense_policy#3]",
+    "citations": [
+      {
+        "chunk_id": "expense_policy#3",
+        "document": "Travel and Expense Policy",
+        "section": "Approvals",
+        "snippet": "Managers can approve expenses up to INR 25,000. Anything above INR 25,000 needs director approval.\nApproved claims are reimbursed within 10 business days."
+      }
+    ],
+    "confidence": 0.445,
+    "notes": []
+  }
+}
